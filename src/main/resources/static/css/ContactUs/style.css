@@ -1,0 +1,443 @@
+/* BASE STYLES */
+* {
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #0a0a0a;
+    color: #ffffff;
+    font-family: "Krub", sans-serif;
+    min-height: 100vh;
+}
+
+/* TYPOGRAPHY */
+h1,
+h2,
+h3,
+.mainHeading {
+    font-family: "Lusitana", serif;
+}
+
+.accentText {
+    color: #5a965a;
+}
+
+/* CONTACT */
+.contactPage {
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 180px 8vw 0px;
+    gap: 60px;
+    min-height: 100vh;
+}
+
+.infoSection {
+    width: 45%;
+}
+
+.mainHeading {
+    font-size: 4rem;
+    margin-bottom: 20px;
+}
+
+.introText {
+    color: #b0b0b0;
+    margin-bottom: 20px;
+    font-size: 1.1rem;
+}
+
+.contactInfo {
+    font-style: normal;
+    font-size: 1.3rem;
+    margin-bottom: 40px;
+}
+
+.featureRow {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.featureItem {
+    flex: 1 1 0;
+}
+
+.featureItem h3 {
+    color: #5a965a;
+    font-size: 1.5rem;
+    margin-bottom: 10px;
+}
+
+.featureItem p {
+    color: #888;
+    font-size: 1rem;
+    line-height: 1.5;
+}
+
+/* FORM */
+.mainForm {
+    background: #111;
+    padding: 40px;
+    border-radius: 25px;
+    width: 38vw;
+    border: 1px solid #5a965a;
+}
+
+.formHeading {
+    font-size: 2.2rem;
+}
+
+.formSub {
+    color: #888;
+    margin-bottom: 25px;
+    font-size: 0.9rem;
+}
+
+.phoneRow {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 15px;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.inputField,
+.textArea,
+.dialCode,
+.phoneInput {
+    background: #000;
+    border: 1px solid #333;
+    border-radius: 10px;
+    padding: 15px;
+    color: #fff;
+    font-family: "Krub", sans-serif;
+    font-size: 1rem;
+}
+
+.inputField {
+    width: 100%;
+    margin-bottom: 15px;
+}
+
+.dialCode {
+    flex: 0 0 80px;
+    height: 54px;
+}
+
+.phoneInput {
+    flex: 1;
+    min-width: 0;
+    height: 54px;
+}
+
+.textArea {
+    width: 100%;
+    height: 120px;
+    resize: none;
+    margin-bottom: 15px;
+}
+
+.submitBtn {
+    width: 100%;
+    padding: 18px;
+    background: #5a965a;
+    color: #fff;
+    border-radius: 10px;
+    border: none;
+    cursor: pointer;
+    font-size: 1.1rem;
+    font-family: "Lusitana", serif;
+    font-weight: 700;
+    transition: 0.3s;
+}
+
+.submitBtn:hover {
+    background: #6fb36f;
+}
+
+.policyText {
+    text-align: center;
+    font-size: 0.75rem;
+    color: #555;
+    margin-top: 15px;
+}
+
+/* SCROLL HINT ARROW */
+.scrollHint {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 30px 0;
+    text-decoration: none;
+
+    margin-bottom: 100px;
+}
+
+.scrollHint i {
+    font-size: 1.8rem;
+    color: #5a965a;
+    animation: bounce 1.5s infinite;
+}
+
+@keyframes bounce {
+
+    0%,
+    100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(10px);
+    }
+}
+
+/* MOBILE & DESKTOP RESPONSIVE */
+@media (max-width: 768px) {
+    .navContainer {
+        flex-direction: column;
+        margin: 0 20px;
+        padding: 20px;
+    }
+
+    .navLinks {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 10px;
+    }
+
+    .logoImg {
+        width: 60px;
+    }
+
+    .contactPage {
+        flex-direction: column;
+        padding: 120px 20px 0px;
+    }
+
+    .infoSection {
+        width: 90%;
+        text-align: center;
+    }
+
+    .mainHeading {
+        font-size: 2.5rem;
+    }
+
+    .featureRow {
+        flex-direction: column;
+    }
+
+    .mainForm {
+        width: 90%;
+    }
+
+    .inputField,
+    .textArea,
+    .dialCode,
+    .phoneInput {
+        font-size: 16px;
+    }
+}
+
+@media (max-width: 375px) {
+    .navContainer {
+        margin: 0 15px;
+        padding: 15px;
+    }
+
+    .contactPage {
+        padding: 200px 15px 30px;
+    }
+
+    .mainHeading {
+        font-size: 2rem;
+    }
+
+    .formHeading {
+        font-size: 1.6rem;
+    }
+}
+
+/* FAQ SECTION */
+.faqTitle {
+    background-color: #5a965a;
+    background-image: url(../../Assets/CustomerServicePage/faqs-bg.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    border-radius: 20px 20px 0 0;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 1rem;
+    overflow: hidden;
+
+    @media (min-width: 1025px) {
+        color: #0a100a;
+        aspect-ratio: 1920 / 400;
+
+        & .backgroundImage {
+            display: none;
+        }
+    }
+
+    @media (max-width: 1024px) {
+        background-image: none;
+    }
+
+    @media (max-width: 480px) {
+        margin-top: 0;
+    }
+
+    & h1 {
+        font-family: "Lusitana", serif;
+        font-size: 4rem;
+        margin: 80px 20px 0 50px;
+        width: fit-content;
+
+        @media (max-width: 1025px) {
+            margin: 50px 20px 0 20px;
+            font-size: 2.5rem;
+        }
+
+        @media (max-width: 375px) {
+            font-size: 2rem;
+        }
+    }
+
+    & span {
+        font-family: "Krub", sans-serif;
+        font-size: 1.1rem;
+        margin: 0 20px 30px 20px;
+        width: fit-content;
+
+        @media (min-width: 1025px) {
+            margin: 0 20px 50px 50px;
+            font-size: 1.4rem;
+        }
+    }
+}
+
+.faqContainer {
+    display: flex;
+    flex-direction: column;
+    padding: 60px 20px;
+
+    @media (min-width: 1025px) {
+        flex-direction: row;
+        padding: 100px 40px;
+    }
+}
+
+.faqList {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+
+    @media (min-width: 1025px) {
+        flex: 0 0 30%;
+    }
+
+    & .faqCategory {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        cursor: pointer;
+        border-bottom: 1px solid #333;
+        padding: 18px 10px;
+        font-family: "Krub", sans-serif;
+        font-size: 1.1rem;
+
+        @media (min-width: 1025px) {
+            font-size: 1.3rem;
+        }
+
+        & img {
+            width: 30px;
+            height: 30px;
+        }
+    }
+}
+
+.faqItem {
+    display: flex;
+    flex-direction: column;
+    border-bottom: 1px solid #333;
+    padding: 18px 10px;
+    gap: 15px;
+
+    & .faqQuestion {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        font-family: "Lusitana", serif;
+        font-size: 1.1rem;
+        font-weight: 600;
+        cursor: pointer;
+
+        @media (min-width: 1025px) {
+            font-size: 1.5rem;
+        }
+
+        & img {
+            width: 15px;
+            height: 15px;
+        }
+    }
+
+    & .faqAnswer {
+        font-family: "Krub", sans-serif;
+        font-size: 1.2rem;
+        display: none;
+        color: #b0b0b0;
+        line-height: 1.5;
+
+        @media (max-width: 480px) {
+            font-size: 0.95rem;
+        }
+    }
+}
+
+.faqContent {
+    display: none;
+
+    @media (min-width: 1025px) {
+        display: flex;
+        flex-direction: column;
+        flex: 1;
+        gap: 0;
+        margin: 0 0 0 20px;
+        padding: 0;
+    }
+}
+
+.arrowNormal,
+.arrowRotated {
+    transition: transform 0.3s ease;
+}
+
+.arrowNormal {
+    transform: rotate(0deg);
+}
+
+.arrowRotated {
+    transform: rotate(90deg);
+
+    @media (min-width: 1025px) {
+        transform: rotate(0deg);
+    }
+}
+
+.selected {
+    background-color: #5a965a;
+    border-radius: 6px;
+
+    & img {
+        filter: saturate(0) brightness(2)
+    }
+}

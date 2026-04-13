@@ -1,0 +1,451 @@
+/* RESET & BASE */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Krub", sans-serif;
+    min-height: 100vh;
+    color: #eff5ef;
+    background: url('https://i.pinimg.com/736x/78/17/95/7817959bb81724c54847cb408fd4afe0.jpg') center/cover no-repeat;
+    background-attachment: fixed;
+    background-color: #040604;
+    position: relative;
+}
+
+body::before {
+    content: "";
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.75);
+    z-index: -1;
+}
+
+/* RENTAL INFO CARD */
+.rentalInfo {
+    max-width: 1100px;
+    margin: 30px 15px;
+    padding: 20px;
+    background: rgba(4, 6, 4, 0.85);
+    backdrop-filter: blur(10px);
+    border-radius: 12px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.4);
+    text-align: center;
+    position: relative;
+}
+
+.rentalInfo h1 {
+    font-family: "Lusitana", serif;
+    font-size: 22px;
+    margin-bottom: 10px;
+    margin-top: 30px;
+}
+
+.rentalInfo p {
+    color: #eff5ef;
+    font-size: 14px;
+    margin-bottom: 25px;
+}
+
+.backBtn {
+    position: absolute;
+    top: 15px;
+    right: 15px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 36px;
+    height: 36px;
+    font-size: 24px;
+    color: #eff5ef;
+    text-decoration: none;
+}
+
+/* FORM LAYOUT */
+.rentalSection {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.documentUpload {
+    flex: 1;
+    min-width: 0;
+}
+
+.documentUpload h2 {
+    font-family: "Lusitana", serif;
+    font-size: 18px;
+    margin-bottom: 18px;
+}
+
+/* FORM FIELDS */
+.formSection,
+.fileSection {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    align-items: start;
+    margin-bottom: 16px;
+}
+
+.formSection label,
+.fileSection label {
+    font-size: 14px;
+    color: #eff5ef;
+    display: block;
+}
+
+.formSection input,
+.fileSection input {
+    width: 100%;
+    padding: 10px;
+    border-radius: 6px;
+    border: 1px solid #5a965a;
+    background: rgba(4, 6, 4, 0.5);
+    color: #eff5ef;
+    font-family: "Krub", sans-serif;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.formSection input:focus,
+.fileSection input:focus {
+    outline: none;
+    border-color: #477669;
+    box-shadow: 0 0 0 3px rgba(71, 118, 105, 0.3);
+}
+
+.formTerms {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 10px;
+    align-items: center;
+}
+
+.fileInfo {
+    font-size: 12px;
+    color: #eff5ef;
+}
+
+.fileInfo p {
+    margin-bottom: 0;
+}
+
+/* SUBMIT BUTTON */
+button[type="submit"] {
+    width: 100%;
+    padding: 12px;
+    background: linear-gradient(135deg, #477669, #345647);
+    border: none;
+    border-radius: 50px;
+    font-family: "Krub", sans-serif;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+    color: #eff5ef;
+    margin-bottom: 16px;
+}
+
+button[type="submit"]:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.4);
+}
+
+/* SUCCESS MESSAGE */
+#successMessage {
+    background: #5a965a;
+    color: #eff5ef;
+    padding: 14px;
+    margin-top: 20px;
+    border-radius: 8px;
+    font-size: 14px;
+    display: none;
+}
+
+/* CAR TABLE */
+.rentalInfo>h2 {
+    font-family: "Lusitana", serif;
+    font-size: 18px;
+    margin-top: 30px;
+    margin-bottom: 10px;
+}
+
+.carTable {
+    width: 100%;
+    margin-top: 20px;
+    border-collapse: collapse;
+    border-radius: 10px;
+    overflow: hidden;
+    display: none;
+    table-layout: auto;
+    font-size: 12px;
+}
+
+.carTable th {
+    background: #040604;
+    padding: 10px 6px;
+    font-size: 12px;
+}
+
+.carTable td {
+    padding: 10px 6px;
+    background: rgba(4, 6, 4, 0.75);
+}
+
+.carTable tr {
+    transition: 0.25s;
+}
+
+.carTable tr:hover {
+    background: #345647;
+}
+
+.carTable img {
+    width: 60px;
+    border-radius: 6px;
+}
+
+.carTable th,
+.carTable td {
+    text-align: center;
+    vertical-align: middle;
+}
+
+.rentButton {
+    padding: 6px 10px;
+    border-radius: 25px;
+    border: none;
+    background: #477669;
+    color: #eff5ef;
+    font-size: 12px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.rentButton:disabled {
+    background: #345647;
+    cursor: not-allowed;
+}
+
+.rentButton:hover:not(:disabled) {
+    background: #5a965a;
+}
+
+
+/* RESPONSIVE - 390px */
+@media (min-width: 390px) {
+    .rentalInfo {
+        margin: 100px 20px;
+        padding: 24px;
+    }
+
+    .rentalInfo h1 {
+        font-size: 26px;
+    }
+
+    .rentalInfo p {
+        font-size: 15px;
+        margin-bottom: 30px;
+    }
+
+    .backBtn {
+        font-size: 28px;
+    }
+
+    .documentUpload h2 {
+        font-size: 20px;
+    }
+
+    .formSection label,
+    .fileSection label {
+        font-size: 15px;
+    }
+
+    .formSection input,
+    .fileSection input {
+        padding: 12px;
+        font-size: 15px;
+    }
+
+    .fileInfo {
+        font-size: 13px;
+    }
+
+    button[type="submit"] {
+        padding: 14px;
+        font-size: 15px;
+    }
+
+    #successMessage {
+        padding: 16px;
+        font-size: 15px;
+    }
+
+    .rentalInfo>h2 {
+        font-size: 20px;
+    }
+
+    .carTable {
+        font-size: 13px;
+    }
+
+    .carTable th {
+        padding: 12px 8px;
+        font-size: 13px;
+    }
+
+    .carTable td {
+        padding: 12px 8px;
+    }
+
+    .carTable img {
+        width: 70px;
+    }
+
+    .rentButton {
+        padding: 7px 12px;
+        font-size: 13px;
+    }
+}
+
+/* RESPONSIVE - 768px */
+@media (min-width: 768px) {
+    .rentalInfo {
+        margin: 150px auto 60px auto;
+        padding: 35px;
+        border-radius: 16px;
+    }
+
+    .rentalInfo h1 {
+        font-size: 32px;
+        margin-bottom: 14px;
+        margin-top: 10px;
+    }
+
+    .rentalInfo p {
+        font-size: 16px;
+        margin-bottom: 35px;
+    }
+
+    .backBtn {
+        top: 20px;
+        right: 20px;
+        font-size: 36px;
+    }
+
+    .documentUpload h2 {
+        font-size: 22px;
+        margin-bottom: 22px;
+    }
+
+    .formSection label,
+    .fileSection label {
+        font-size: 16px;
+    }
+
+    .formSection input,
+    .fileSection input {
+        padding: 14px;
+        font-size: 16px;
+        border-radius: 8px;
+    }
+
+    .fileInfo {
+        font-size: 14px;
+    }
+
+    button[type="submit"] {
+        padding: 15px;
+        font-size: 16px;
+    }
+
+    #successMessage {
+        padding: 20px;
+        font-size: 16px;
+        border-radius: 10px;
+    }
+
+    .rentalInfo>h2 {
+        font-size: 22px;
+    }
+
+    .carTable {
+        margin-top: 30px;
+        table-layout: fixed;
+        font-size: 15px;
+    }
+
+    .carTable th {
+        padding: 15px;
+        font-size: 15px;
+    }
+
+    .carTable td {
+        padding: 15px;
+    }
+
+    .carTable img {
+        width: 90px;
+        border-radius: 8px;
+    }
+
+    .carTable th:nth-child(1),
+    .carTable td:nth-child(1) {
+        width: 20%;
+    }
+
+    .carTable th:nth-child(2),
+    .carTable td:nth-child(2) {
+        width: 40%;
+    }
+
+    .carTable th:nth-child(3),
+    .carTable td:nth-child(3) {
+        width: 20%;
+    }
+
+    .carTable th:nth-child(4),
+    .carTable td:nth-child(4) {
+        width: 20%;
+    }
+
+    .rentButton {
+        padding: 8px 15px;
+        font-size: 14px;
+    }
+}
+
+/* RESPONSIVE - 1366px */
+@media (min-width: 1366px) {
+    .rentalInfo {
+        margin: 150px auto 60px auto;
+        padding: 45px;
+    }
+
+    .rentalInfo h1 {
+        font-size: 38px;
+    }
+
+    .rentalInfo p {
+        font-size: 17px;
+        margin-bottom: 40px;
+    }
+
+    .documentUpload h2 {
+        font-size: 24px;
+        margin-bottom: 25px;
+    }
+
+    .rentalInfo>h2 {
+        font-size: 24px;
+    }
+
+    .carTable th,
+    .carTable td {
+        padding: 18px;
+    }
+}

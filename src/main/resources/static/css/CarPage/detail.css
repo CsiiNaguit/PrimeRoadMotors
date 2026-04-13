@@ -1,0 +1,1131 @@
+
+ 
+.detailMain {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 0 32px; 
+    margin-top: 100px;
+}
+
+.detailMain h2{
+    color: var(--cream);
+}
+ 
+.mobHero {
+    display: none;
+    flex-direction: column;
+    align-items: center;
+    padding: 24px 20px 20px;
+    background: #1a1b18;
+    position: relative;
+}
+
+.mobHero i{
+    font-size: 30px;
+    color: var(--cream);
+    z-index: 1000;
+    left: 20px;
+    position: absolute;
+}
+
+.mobMain {
+    width: 280px; 
+    height: 280px;
+    object-fit: contain;
+    border-radius: 50%; 
+    background: var(--surface);
+    border: 1px solid var(--border); 
+}
+
+.mobMain .ph { 
+    width: 100%; 
+    height: 100%; 
+    border: none; 
+}
+
+.mobDots {
+    display: flex; 
+    gap: 8px;
+    margin-top: 20px;
+    list-style: none;
+}
+
+.mobDot {
+    width: 10px; 
+    height: 10px; 
+    border-radius: 50%;
+    background: var(--dim); 
+    transition: background .2s;
+}
+
+.mobDot.active { 
+    background-color: var(--primary-lt);
+}
+ 
+.carDetail {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 56px;
+    padding: 60px 0 40px;
+    align-items: start;
+}
+
+ 
+.mainImage {
+    width: 100%; 
+    height: 22.813rem;
+    border-radius: 12px; 
+    background-color: var(--surface);
+    overflow: hidden;
+    margin-bottom: 14px;
+    object-fit:scale-down;
+    border: 1px solid var(--border);
+}
+
+.mainImage .ph { 
+    width: 100%; 
+    height: 100%; 
+    border: none; 
+    border-radius: 0; 
+}
+
+.thumbRow { 
+    display: flex; 
+    gap: 10px; 
+    list-style: none;
+}
+
+.thumb {
+    width: 5.625rem; 
+    height: 4.375rem;
+    border-radius: 8px; 
+    background-color: var(--surface);
+    overflow: hidden;
+    border: 3px solid var(--border);
+    cursor: pointer; 
+    flex-shrink: 0;
+    object-fit: scale-down;
+    transition: border-color .2s; 
+    padding: 0;
+}
+
+.thumb:hover, 
+.thumb.active { 
+    border-color: var(--primary);  
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.1);
+    transform: translateY(-4px);
+}
+
+.thumb .ph { 
+    width: 100%; 
+    height: 100%; 
+    border: none; 
+    border-radius: 0; 
+}
+
+.carName { 
+    font-size: 32px; 
+    font-weight: 600;
+    color: var(--dark); 
+    letter-spacing: -.5px;
+    margin-bottom: 6px;
+    line-height: 1.2;
+}
+
+.carPrice {
+    font-size: 22px; 
+    font-weight: 600;
+    color: var(--primary); 
+    margin-bottom: 18px;
+}
+
+ 
+.carDesc {
+    font-size: 13.5px; 
+    color: var(--dark);  
+    margin-bottom: 32px;
+    font-weight: 300;
+}
+
+.readMore { 
+    color: var(--primary); 
+    font-weight: 500; 
+    display: inline-block;
+    transition: color .2s;
+}
+
+.readMore:hover {
+    color: var(--gold-lt);
+    text-decoration: underline;
+}
+
+.specsLabel {
+    font-size: 11px; 
+    font-weight: 600;
+    letter-spacing: 2px; 
+    text-transform: uppercase;
+    color: var(--primary); 
+    margin-bottom: 16px;
+}
+
+.detailMain ul {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 12px; 
+    margin-bottom: 32px;
+}
+
+.detailMain ul li {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 10px; 
+    padding: 12px 14px;
+    display: flex; 
+    align-items: center; 
+    gap: 10px;
+    transition: border-color .2s;
+    margin: 0;
+    color: var(--cream);
+}
+
+.detailMain ul li:hover {  
+    border-color: var(--primary);
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.1); 
+}
+
+.specIcon {
+    width: 24px; 
+    height: 24px; 
+    padding: 4px;
+    border-radius: 8px;
+    background: rgba(201,164,90,0.1);
+    display: flex; 
+    align-items: center; 
+    justify-content: center;
+    flex-shrink: 0;
+}
+
+.specIcon svg , .specIcon i { 
+    stroke: var(--dark); 
+}
+
+
+
+
+    
+.mobSpecPill {
+    display: flex; 
+    flex-direction: column; 
+    align-items: center; 
+    justify-content: center;
+    background-color: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 12px 16px;
+    min-width: 80px;
+    flex-shrink: 0;
+}
+
+.pillIcon {
+    width: 24px; 
+    height: 24px;
+    padding: 4px;
+    background: rgba(201,164,90,0.1);
+    border-radius: 10px;
+    display: flex; 
+    align-items: center; 
+    justify-content: center;
+    margin-bottom: 8px;
+    color: var(--dark);
+}
+
+.pillIcon svg { 
+    stroke: var(--dark); 
+}
+
+
+
+.specName { 
+    font-size: 10px; 
+    font-weight: 500;   
+    margin-bottom: 2px; 
+}
+
+.specVal {  
+    font-size: 13px; 
+    font-weight: 500;  
+}
+ 
+.mobSpecs {
+    display: none;
+    gap: 10px;
+    overflow-x: auto;
+    padding-bottom: 4px;
+    margin-bottom: 32px;
+    scrollbar-width: none;
+    list-style: none;
+}
+
+.mobSpecs::-webkit-scrollbar { 
+    display: none; 
+}
+
+
+.carActions{
+    display: flex;
+    flex-direction: row;
+    gap: 10px;
+}
+
+.btnTestDrive {
+    display: inline-flex; 
+    align-items: center; 
+    gap: 10px;
+    padding: 14px 36px;
+    background: var(--primary); 
+    color: var(--cream); 
+    font-size: 14px; 
+    font-weight: 600;
+    border: none; 
+    border-radius: 8px; 
+    cursor: pointer;
+    transition: background .2s, transform .15s;
+    width: 100%;
+    justify-content: center;
+}
+
+.btnTestDrive:hover { 
+    background-color: var(--primary-lt);
+    color: var(--cream);
+    border: 2px solid var(--primary);  
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.1);
+    transform: translateY(-4px);
+}
+
+
+
+.btnAddGarage { 
+       
+    background-color: var(--surface);
+    font-weight: 600;
+    border: 2px solid var(--primary); 
+    border-radius: 8px; 
+    color: var(--cream);
+    cursor: pointer;
+    transition: background .2s, transform .15s;
+    width: 58px; 
+    height: 50px;
+}
+ 
+
+ 
+.btnAddGarage.active {
+    transform: scale(0.92);
+    background-color: var(--primary);
+    color: white;
+    border-color: var(--primary);
+}
+
+.btnAddGarage.active:hover{
+    color: var(--cream);
+    background-color: var(--surface); 
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.1);
+    transform: translateY(-4px);
+}
+
+
+.btnAddGarage:hover{
+    background-color: var(--primary);
+    color: var(--cream); 
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.1);
+    transform: translateY(-4px);
+}
+
+
+.addToGarage.remove-mode {
+    /* background-color: white;   */
+    background-color: var(--surface);
+    color: tomato;
+    border: 1px solid tomato;
+}
+
+.addToGarage.remove-mode:hover {
+    background-color: #dc2626;
+    color: white;
+}
+.addToGarage.remove-mode:hover svg {
+    color: white;
+}
+
+.addToGarage.remove-mode svg{
+    color: tomato;
+}
+ 
+.detailMain .carInfo{ 
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+
+ 
+.detailMain .divider {  
+    height: 1px;
+    background: var(--surface); 
+    border: none;
+}
+ 
+.reviewsSection { 
+    padding: 56px 0; 
+}
+
+.sectionTitle {  
+    font-size: 26px; 
+    font-weight: 600; 
+      
+    margin-bottom: 4px;
+}
+
+.reviewsMeta {
+    font-size: 14px;
+    margin-bottom: 32px; 
+}
+ 
+
+.ratingBars { 
+    margin-bottom: 36px; 
+    list-style: none;
+}
+
+.ratingRow { 
+    display: flex; 
+    align-items: center; 
+    gap: 14px; 
+    margin-bottom: 10px; 
+}
+
+.starLabel { 
+    font-size: 12px; 
+    color: var(--muted); 
+    width: 42px; 
+    flex-shrink: 0; 
+}
+
+.barTrack { 
+    flex: 1; 
+    height: 6px; 
+    background: var(--muted); 
+    border-radius: 3px; 
+    overflow: hidden; 
+}
+
+.barFill {
+    height: 100%;
+    background: linear-gradient(90deg, var(--primary), var(--primary-lt)); 
+    border-radius: 3px; 
+}
+
+.pct { 
+    font-size: 12px; 
+    color: var(--muted); 
+    width: 36px; 
+    text-align: right; 
+    flex-shrink: 0; 
+}
+
+.reviewsControls { 
+    display: flex; 
+    gap: 12px; 
+    margin-bottom: 32px; 
+}
+
+.reviewSearch {
+    flex: 1; 
+    display: flex; 
+    align-items: center; 
+    gap: 10px; 
+    border: 1px solid var(--surface);
+    border-radius: 8px; 
+    padding: 12px 16px;
+}
+
+.reviewSearch svg { 
+    stroke: var(--dim); 
+    flex-shrink: 0; 
+}
+
+.reviewSearch input { 
+    border: none; 
+    outline: none; 
+    background-color: var(--bg);
+    font-size: 14px;  
+    width: 100%;
+}
+
+.reviewSearch input::placeholder { 
+    color: var(--dim); 
+}
+
+.sortWrapper {
+    position: relative;
+    display: inline-block;
+}
+
+.sortSelect {
+    appearance: none;
+    -webkit-appearance: none;
+    -moz-appearance: none;
+
+    display: flex;
+    align-items: center;
+    background-color: var(--bg);
+    padding: 12px 40px 12px 20px;  
+    border: 1px solid var(--surface);
+    color: var(--cream);
+    width: 100%;
+    border-radius: 8px;  
+    font-size: 13px;
+    cursor: pointer;
+    white-space: nowrap;
+    transition: border-color .2s;
+}
+ 
+.sortSelect:hover {
+    border-color: var(--primary);
+}
+ 
+.sortWrapper::after {
+    content: "";
+    position: absolute;
+    top: 50%;
+    right: 16px;
+    width: 14px;
+    height: 14px;
+    pointer-events: none;
+    transform: translateY(-50%);
+    background: url("data:image/svg+xml,%3Csvg width='14' height='14' viewBox='0 0 24 24' fill='none' stroke='%23aaa' stroke-width='2' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M6 9l6 6 6-6'/%3E%3C/svg%3E") no-repeat center;
+}
+
+.reviewList { 
+    list-style: none; 
+}
+
+.reviewList {
+    color: var(--cream);
+}
+
+.reviewItem { 
+    padding: 28px 0; 
+    border-bottom: 1px solid var(--border); 
+}
+
+.reviewItem:last-child { 
+    border-bottom: none; 
+}
+
+.reviewHeader { 
+    display: flex; 
+    align-items: center; 
+    justify-content: space-between; 
+    margin-bottom: 12px; 
+}
+
+.reviewer { 
+    display: flex; 
+    align-items: center; 
+    gap: 12px; 
+}
+
+.reviewerAvatar {
+    width: 40px; 
+    height: 40px; 
+    border-radius: 50%;
+    background: var(--surface); 
+    border: 1.5px solid var(--border);
+    display: flex; 
+    align-items: center; 
+    justify-content: center; 
+    font-size: 16px; 
+    color: var(--primary); 
+    font-weight: 600;
+}
+
+.reviewerName {  
+    font-weight: 500;  
+}
+
+.reviewerStars { 
+    font-size: 11px; 
+    color: var(--primary); 
+    letter-spacing: 2px; 
+    margin-top: 2px; 
+}
+ 
+
+.reviewBody {  
+    font-weight: 300;   
+}
+ 
+.recoSection { 
+    padding: 56px 0 72px; 
+}
+
+.recoGrid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 16px; 
+    margin-top: 28px;
+    list-style: none;
+}
+
+.recoCard { 
+    border: 1px solid var(--border);
+    background-color: var(--surface);
+    border-radius: 12px; 
+    overflow: hidden;
+    transition: border-color .2s, transform .2s;
+    margin: 0;
+}
+
+.recoCard:hover { 
+    cursor: pointer;
+    border-color: var(--primary);
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.1);
+    transform: translateY(-4px);
+}
+
+.recoCard .ph { 
+    width: 100%; 
+    height: 7.5rem; 
+    border: none; 
+    object-fit: contain;
+    border-radius: 0; 
+}
+
+.recoCardBody { 
+    padding: 12px 14px; 
+    display: flex; 
+    align-items: center; 
+    justify-content: space-between; 
+}
+
+.recoName { 
+    font-size: 13px; 
+    font-weight: 500;  
+    margin: 0;
+    color: var(--cream);
+}
+
+.recoPrice { 
+    font-size: 13px; 
+    font-weight: 600; 
+    color: var(--primary); 
+    margin: 0;
+}
+ 
+.mobBottomBar {
+    display: none;
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    height: var(--mob-bar);  
+    background-color: var(--bg);
+    border-top: 1px solid var(--border2);
+    align-items: center;
+    padding: 0 20px;
+    gap: 16px;
+    z-index: 300
+}
+
+.mobBottomBar div { 
+    color:var(--cream);
+    font-size: 22px;
+    font-weight: 600; 
+    flex: 1; 
+}
+
+.mobBottomBar div span {
+    font-size: 13px;
+    font-weight: 400;
+    color: var(--muted)
+}
+
+.mobBuyBtn {
+    flex: 1;
+    padding: 14px;
+    background: var(--primary);
+    color: var(--cream); 
+    font-size: 15px;
+    font-weight: 600;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: background .2s;
+    text-align: center
+}
+
+.mobBuyBtn:hover {
+    background: var(--primary-lt)
+}
+ 
+.modalOverlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(0, 0, 0, 0.75);
+    backdrop-filter: blur(4px);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 1000;
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity 0.3s ease, visibility 0.3s ease;
+    padding: 20px;
+}
+
+.modalOverlay h2{
+    color: var(--cream);
+}
+
+.modalOverlay.active {
+    opacity: 1;
+    visibility: visible;
+}
+
+.modalContent {
+    background: var(--bg);
+    border-radius: 16px;
+    max-width: 560px;
+    width: 100%;
+    max-height: 90vh;
+    overflow-y: auto;
+    position: relative;
+    padding: 40px 32px 32px;
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+    transform: scale(0.95);
+    transition: transform 0.3s ease;
+}
+
+
+.modalContent::-webkit-scrollbar{
+    display: none;
+}
+
+.modalOverlay.active .modalContent {
+    transform: scale(1);
+}
+
+.modalClose {
+    position: absolute;
+    top: 16px;
+    right: 16px;
+    width: 36px;
+    height: 36px;
+    border: 1px solid var(--border);
+    background: transparent;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: border-color 0.2s, background 0.2s;
+    color: var(--dark);
+}
+
+.modalClose:hover {
+    border-color: var(--primary);
+    background: rgba(102, 205, 170, 0.1);
+}
+
+.modalHeader {
+    color: var(--cream);
+    margin-bottom: 28px;
+}
+  
+
+.modalSubtitle {
+    font-size: 14px;
+    color: var(--muted);
+    font-weight: 300;
+}
+ 
+.modalForm {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+.formRow {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 14px;
+}
+
+.formGroup {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.formGroup label {
+    font-size: 12px;
+    font-weight: 500;
+    color: var(--dark);
+}
+
+.formGroup input,
+.formGroup select,
+.formGroup textarea {
+    padding: 12px 14px;
+    border: 1px solid #e5e5e5;
+    border-radius: 8px;
+    font-size: 14px;
+    font-family: var(--sans);
+    color: var(--dark);
+    background: var(--bg);
+    transition: border-color 0.2s;
+}
+
+.formGroup input[type="date"]::-webkit-calendar-picker-indicator { 
+    filter: invert(1);
+}
+
+.formGroup input:focus,
+.formGroup select:focus,
+.formGroup textarea:focus {
+    outline: none;
+    border-color: var(--primary);
+}
+
+.formGroup input::placeholder,
+.formGroup textarea::placeholder {
+    color: var(--dim);
+}
+
+.formGroup select {
+    cursor: pointer;
+}
+
+.formGroup textarea {
+    resize: vertical;
+    min-height: 80px;
+}
+
+.btnSubmit {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    padding: 14px 32px;
+    background: var(--primary);
+    color: var(--bg);
+    font-size: 14px;
+    font-weight: 600;
+    border: none;
+    color: var(--cream);
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background 0.2s, transform 0.15s;
+    margin-top: 8px;
+}
+
+.btnSubmit:hover {
+    background: var(--primary-lt);
+    transform: translateY(-1px);
+}
+ 
+.successContent {
+    text-align: center;
+    padding: 48px 32px 32px;
+}
+
+.successIcon {
+    width: 80px;
+    height: 80px;
+    margin: 0 auto 24px;
+    background: rgba(102, 205, 170, 0.1);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.successIcon svg {
+    stroke: var(--primary);
+}
+ 
+
+.successMessage {
+    font-size: 14px;
+    color: var(--muted);
+    line-height: 1.6;
+    margin-bottom: 28px;
+}
+
+.successDetails {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 20px;
+    text-align: left;
+    margin-bottom: 28px;
+}
+
+.successDetails p {
+    font-size: 13px;
+    font-weight: 600;
+    color: var(--dark);
+    margin-bottom: 12px;
+}
+
+.successDetails ul {
+    list-style: none;
+    padding: 0;
+}
+
+.successDetails li {
+    font-size: 13px;
+    color: var(--dark);
+    font-weight: 300;
+    padding: 6px 0 6px 24px;
+    position: relative;
+}
+
+.successDetails li::before {
+    content: "✓";
+    position: absolute;
+    left: 0;
+    color: var(--primary);
+    font-weight: 600;
+}
+ 
+ 
+
+@keyframes fadeUp {
+    from {
+        opacity: 0;
+        transform: translateY(18px)
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0)
+    }
+}
+ 
+.carDetail,
+.mobHero,
+.reviewsSection,
+.recoSection { 
+    animation: fadeUp .55s ease both; 
+}
+
+
+
+ 
+@media (max-width: 860px) { 
+
+    .detailMain {
+        padding: 0 20px; 
+    }
+
+    .carDetail {
+        grid-template-columns: 1fr;
+        gap: 32px;
+        padding: 32px 0 24px;
+    }
+    
+    .mainImage { 
+        height: 260px; 
+    }
+
+    .detailMain ul { 
+        grid-template-columns: 1fr 1fr; 
+    }
+
+    .recoGrid { 
+        grid-template-columns: repeat(2, 1fr); 
+    }
+ 
+
+    .formRow {
+        grid-template-columns: 1fr;
+    }
+}
+ 
+@media (max-width: 480px) {
+
+     
+    .mobHero { 
+        display: flex; 
+        padding: 80px 0 20px 0;
+    }
+    
+    .carImages { 
+        display: none; 
+    }
+
+     
+    .carDetail {
+        display: block;
+        padding: 24px 0 0;
+    }
+
+    .detailMain {
+        padding: 0 20px;
+        margin-top: 30px;
+    }
+
+    
+    .carName { 
+        font-size: 24px; 
+        margin-bottom: 4px; 
+    }
+    
+    .carPrice { 
+        display: none; 
+    }
+    
+    .carDesc { 
+        font-size: 13px; 
+        margin-bottom: 24px; 
+    }
+ 
+    .specsLabel { 
+        display: none; 
+    }
+    
+    .detailMain ul { 
+        display: flex; 
+        justify-content: space-around; 
+    } 
+
+    .detailMain ul .specName{
+        display: none;
+    }
+
+    .detailMain ul li {
+        all: unset;
+        display: flex; 
+        color: var(--cream);
+        align-items: center;
+        flex-direction: column; 
+    }
+
+    .specIcon {
+        width: 50px; 
+        height: 50px; 
+        padding: 12px;
+        border-radius: 8px;
+        /* background: rgba(201,164,90,0.1); */
+        display: flex; 
+        color: var(--cream);
+        background-color: var(--surface);
+        align-items: center; 
+        justify-content: center;
+        flex-shrink: 0;
+    }
+
+     
+    .btnTestDrive   { 
+        display: none; 
+    }
+
+     
+    .reviewsSection { 
+        padding: 36px 0; 
+    }
+    
+    .recoSection h2 , .reviewsSection h2  { 
+        font-size: 22px; 
+    }
+    
+    .reviewsControls { 
+        flex-direction: column; 
+        gap: 10px; 
+    }
+    
+    .sortBtn { 
+        width: 100%; 
+        justify-content: space-between; 
+    }
+    
+    .reviewHeader { 
+        flex-wrap: wrap; 
+        gap: 6px; 
+    }
+    
+    .reviewDate { 
+        width: 100%; 
+        padding-left: 52px; 
+        margin-top: -4px; 
+    }
+
+   
+    .recoSection { 
+        padding: 36px 0 100px; 
+    }
+    
+    .recoGrid { 
+        grid-template-columns: repeat(2, 1fr); 
+        gap: 12px; 
+        margin-top: 18px; 
+    }
+    
+    .recoCard .ph { 
+        height: 100px; 
+    }
+
+     
+    .mobBottomBar {
+        display: flex
+    }
+
+     
+    .modalContent {
+        padding: 32px 24px 24px;
+    }
+
+    .modalHeader h2 {
+        font-size: 20px;
+    }
+
+    .formRow {
+        grid-template-columns: 1fr;
+    }
+
+    .mobSpecs { 
+        display: flex; 
+        justify-content: space-between;
+    }
+ 
+
+
+ 
+     
+}
+
+
+.mainImage, .mobMain {
+    transition: clip-path 0.6s cubic-bezier(0.77, 0, 0.175, 1),
+                opacity 0.5s ease,
+                transform 0.6s ease;
+    clip-path: polygon(0 0, 100% 0, 100% 100%, 0% 100%);
+}
+
+.mainImage.slide-left, .mobMain.slide-left {
+    clip-path: polygon(0 0, 0 0, 0 100%, 0% 100%);
+    opacity: 0;
+    transform: translateX(-10px);
+}
+
+.mainImage.slide-right, .mobMain.slide-right {
+    clip-path: polygon(100% 0, 100% 0, 100% 100%, 100% 100%);
+    opacity: 0;
+    transform: translateX(10px);
+}

@@ -1,0 +1,289 @@
+/* RESET & BASE */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-image: url('https://i.pinimg.com/736x/21/3c/45/213c4563c3a2c43599949bfda57db42d.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    color: #eff5ef;
+    background-color: #040604;
+    min-height: 100vh;
+}
+
+h1,
+h2,
+h3 {
+    font-family: 'Lusitana', serif;
+}
+
+a,
+p,
+span {
+    font-family: 'Krub', serif;
+}
+
+/* MAIN LAYOUT */
+main {
+    width: 100%;
+    max-width: 1200px;
+    margin: 30px auto;
+    padding: 20px;
+    background-color: rgba(4, 6, 4, 0.75);
+    border-radius: 8px;
+    box-shadow: 0px 6px 12px rgba(0, 0, 0, 0.3);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+    position: relative;
+}
+
+main>section {
+    width: 100%;
+}
+
+.backBtn {
+    position: absolute;
+    top: 40px;
+    right: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 36px;
+    height: 36px;
+    font-size: 30px;
+}
+
+
+/* HEADINGS */
+h1 {
+    text-align: center;
+    font-size: 22px;
+    color: #eff5ef;
+    text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.7);
+    margin-top: 40px;
+    margin-bottom: 16px;
+}
+
+h2 {
+    font-size: 18px;
+    color: #eff5ef;
+    margin-bottom: 10px;
+    text-align: center;
+}
+
+/* FORM FIELDS */
+fieldset {
+    border: none;
+    padding: 0;
+    margin: 0;
+}
+
+fieldset label {
+    font-size: 14px;
+    margin-bottom: 6px;
+    display: block;
+    color: #eff5ef;
+}
+
+fieldset input[type="text"],
+fieldset input[type="email"],
+fieldset input[type="tel"],
+fieldset input[type="file"] {
+    width: 100%;
+    padding: 10px;
+    font-size: 14px;
+    border: 1px solid #5a965a;
+    border-radius: 6px;
+    margin-bottom: 12px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    background-color: rgba(4, 6, 4, 0.5);
+    color: #eff5ef;
+}
+
+.fileInfo {
+    font-size: 12px;
+    color: #eff5ef;
+    margin-top: 5px;
+}
+
+/* SUBMIT BUTTON */
+button[type="submit"] {
+    width: 100%;
+    padding: 12px;
+    font-size: 14px;
+    background-color: #477669;
+    color: #eff5ef;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+button[type="submit"]:hover {
+    background-color: #5a965a;
+}
+
+/* ASIDE IMAGE */
+aside {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+aside img {
+    width: 100%;
+    max-width: 400px;
+    height: auto;
+    border-radius: 8px;
+}
+
+output {
+    background-color: #5a965a;
+    color: #eff5ef;
+    padding: 12px;
+    text-align: center;
+    font-size: 14px;
+    border-radius: 6px;
+    margin-top: 16px;
+    display: none;
+}
+
+/* RESPONSIVE - 390px */
+@media (min-width: 390px) {
+    main {
+        margin: 40px auto;
+        padding: 24px;
+    }
+
+    aside img {
+        display: none;
+    }
+
+    h1 {
+        font-size: 26px;
+    }
+
+    h2 {
+        font-size: 20px;
+    }
+
+    fieldset label {
+        font-size: 15px;
+        margin-bottom: 8px;
+    }
+
+    fieldset input[type="text"],
+    fieldset input[type="email"],
+    fieldset input[type="tel"],
+    fieldset input[type="file"] {
+        padding: 12px;
+        font-size: 15px;
+    }
+
+    .fileInfo {
+        font-size: 13px;
+    }
+
+    button[type="submit"] {
+        padding: 14px;
+        font-size: 15px;
+    }
+
+    output {
+        font-size: 16px;
+        padding: 14px;
+    }
+}
+
+/* RESPONSIVE - 768px */
+@media (min-width: 768px) {
+    main {
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: center;
+        margin: 150px auto;
+        padding: 30px;
+    }
+
+    main>section {
+        width: 50%;
+    }
+
+    .backBtn {
+        top: 30px;
+        right: 30px;
+        font-size: 40px;
+    }
+
+
+    aside img {
+        display: block;
+    }
+
+    h1 {
+        font-size: 28px;
+    }
+
+    h2 {
+        font-size: 22px;
+    }
+
+    fieldset label {
+        font-size: 16px;
+    }
+
+    fieldset input[type="text"],
+    fieldset input[type="email"],
+    fieldset input[type="tel"],
+    fieldset input[type="file"] {
+        padding: 14px;
+        font-size: 16px;
+        margin-bottom: 15px;
+    }
+
+    .fileInfo {
+        font-size: 14px;
+    }
+
+    button[type="submit"] {
+        padding: 14px;
+        font-size: 16px;
+    }
+
+    aside {
+        width: 50%;
+    }
+
+    aside img {
+        width: 80%;
+        max-width: none;
+    }
+
+    output {
+        font-size: 18px;
+        padding: 15px;
+    }
+}
+
+/* RESPONSIVE - 1366px */
+@media (min-width: 1366px) {
+    main {
+        margin: 150px auto;
+    }
+
+    h1 {
+        font-size: 30px;
+    }
+
+    h2 {
+        font-size: 24px;
+    }
+}

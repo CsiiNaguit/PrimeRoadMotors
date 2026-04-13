@@ -1,0 +1,469 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Krub", sans-serif;
+    line-height: 1.6;
+}
+
+h2,
+h3 {
+    font-family: "Lusitana", serif;
+}
+
+a {
+    text-decoration: none;
+}
+
+p {
+    color: #ccc;
+}
+
+section {
+    padding: 50px 120px;
+}
+
+
+/* ================= HERO SECTION ================= */
+#hero {
+    position: relative;
+    height: 100vh;
+    background-image: url("/FrontEnd/Assets/LandingPage/homebg.jpeg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    padding-top: 200px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+#hero::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.8);
+    z-index: 0;
+}
+
+.heroContent {
+    flex: 1;
+    position: relative;
+    z-index: 2;
+    color: white;
+    max-width: 600px;
+}
+
+.heroContent h1 {
+    font-family: "Lusitana", serif;
+    font-size: 2.5rem;
+}
+
+.heroContent p {
+    font-size: 1.1rem;
+}
+
+.heroContent p:nth-child(3) {
+    margin: 20px 0 50px 0;
+}
+
+.heroContent p strong {
+    color: #5a965a;
+}
+
+.heroContent a {
+    background-color: #5a965a;
+    color: white;
+    padding: 10px 20px;
+    cursor: pointer;
+    text-decoration: none;
+    border-radius: 5px;
+    margin-top: 100px;
+}
+
+#brands {
+    z-index: 10;
+    border: #051f20 solid 3px;
+    box-shadow: inset 0 8px 15px rgb(73, 73, 73);
+    padding: 20px 20px;
+    border-radius: 10px;
+}
+
+#brands h2 {
+    color: white;
+    text-align: center;
+    font-size: 2rem;
+}
+
+.brandRow {
+    display: flex;
+    justify-content: space-evenly;
+    flex-wrap: wrap;
+    gap: 20px;
+    margin-top: 20px;
+}
+
+.brandRow img {
+    width: 100px;
+    height: auto;
+}
+
+/* ================= VEHICLE SECTION ================= */
+#vehicles {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    background-color: #8b907c;
+}
+
+#vehicles div:nth-child(2) h2 {
+    color: #051f20;
+    font-size: 2.5rem;
+}
+
+.vehicleGrid,
+.newsGrid {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 25px;
+}
+
+.vehicleGrid article,
+.newsGrid article {
+    border: 1px solid #ccc;
+    width: 250px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.50);
+}
+
+.vehicleGrid article h3,
+.newsGrid article .newsLink {
+    color: #f4f4f4;
+    font-family: "Krub", sans-serif;
+}
+
+.vehicleGrid article div,
+.newsGrid article div {
+    padding: 15px;
+}
+
+.vehicleGrid figure,
+.newsGrid figure {
+    height: 150px;
+    background: white;
+    overflow: hidden;
+    border-radius: 10px 10px 0 0;
+}
+
+.vehicleGrid figure img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    cursor: pointer;
+}
+
+.newsGrid figure img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    cursor: pointer;
+}
+
+.vehicleGrid figure img:hover,
+.newsGrid figure img:hover {
+    transform: scale(1.05);
+    transition: 0.3s ease;
+}
+
+.vehicleGrid article div,
+.newsGrid article div {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.vehicleGrid article div a,
+.newsGrid article div a:nth-child(3),
+.news div:nth-child(3) a,
+.support a,
+.contact article a {
+    padding: 5px 10px;
+    background-color: #384637;
+    color: white;
+    border-radius: 5px;
+    width: fit-content;
+}
+
+.newsGrid article div p {
+    color: #ccc;
+    font-size: 0.9rem;
+}
+
+/* ================= NEWS SECTION ================= */
+.news {
+    background-color: #091315;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.news h2,
+.news .ratings strong {
+    color: white;
+    font-size: 2.5rem;
+}
+
+.news .ratings {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 10px;
+}
+
+.stars {
+    display: flex;
+    gap: 10px;
+    color: #f4b400;
+    /* Gold star color */
+    font-size: 30px;
+    margin: 5px 0;
+}
+
+.ratingsBox strong {
+    font-size: 28px;
+    display: block;
+}
+
+.support {
+    background-color: #fefbf6;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    gap: 20px;
+}
+
+/* ================= CUSTOMER SUPPORT SECTION ================= */
+.faqRow {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    margin: 20px 0;
+}
+
+.faqRow figure {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    text-align: center;
+    gap: 20px;
+    width: 200px;
+    height: 200px;
+    margin: 0;
+    border-radius: 8px;
+    overflow: hidden;
+    padding: 20px;
+    border: #051f20 solid 1px;
+}
+
+.faqRow p {
+    color: #051f20;
+}
+
+.faqRow img {
+    width: 50%;
+    height: 50%;
+    object-fit: cover;
+    align-self: center;
+}
+
+/* ================= LOANS AND INSURANCE SECTION ================= */
+.loans {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-top: #051f20 solid 3px;
+    border-bottom: #051f20 solid 3px;
+}
+
+.loans figure,
+.contact figure {
+    width: 500px;
+    height: 300px;
+}
+
+.loans figure img,
+.contact figure img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.loans article,
+.contact article {
+    max-width: 600px;
+}
+
+.loans article h2,
+.contact article h2 {
+    color: #051f20;
+    font-size: 2.5rem;
+}
+
+.contact article p,
+.contact article strong {
+    color: #051f20;
+    font-size: 1.1rem;
+}
+
+.contact article p {
+    margin: 30px 0;
+}
+
+.contact {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #fefbf6;
+}
+
+.contact figure {
+    border: #051f20 solid 3px;
+    box-shadow: inset 0 8px 15px rgb(73, 73, 73);
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.contact article {
+    display: flex;
+    flex-direction: column;
+}
+
+/* ================= MEDIA QUERIES ================= */
+
+@media (max-width: 900px) {
+    #hero {
+        padding-top: 140px;
+        width: 100vw;
+    }
+
+    .heroContent {
+        text-align: center;
+    }
+
+    .heroContent h1 {
+        font-size: 1.8rem;
+    }
+
+    .heroContent p:nth-child(3) {
+        margin: 20px 0 30px 0;
+    }
+
+    .heroContent a {
+        margin-top: 50px;
+    }
+
+    #brands {
+        padding: 15px;
+    }
+
+    #brands h2 {
+        font-size: 1.5rem;
+    }
+
+    .brandRow img {
+        width: 80px;
+    }
+
+    .vehicleGrid,
+    .newsGrid {
+        justify-content: center;
+    }
+
+    #vehicles div:nth-child(2) h2 {
+        font-size: 1.8rem;
+    }
+
+    .faqRow {
+        flex-direction: column;
+    }
+
+    .loans,
+    .contact {
+        flex-direction: column;
+        gap: 20px;
+        text-align: center;
+    }
+
+    .contact article {
+        align-items: center;
+    }
+}
+
+@media(max-width: 610px) {
+    #hero {
+        padding: 130px 20px 0 20px;
+    }
+
+    .heroContent h1 {
+        font-size: 1.5rem;
+    }
+
+    .heroContent p:nth-child(3) {
+        margin: 20px 0 20px 0;
+    }
+
+    .heroContent a {
+        margin-top: 30px;
+    }
+
+    #brands h2 {
+        font-size: 1.2rem;
+    }
+
+    .brandRow img {
+        width: 60px;
+    }
+
+    #vehicles div:nth-child(2) h2 {
+        font-size: 1.5rem;
+        text-align: center;
+    }
+
+    #vehicles .subText {
+        text-align: center;
+    }
+}
+
+@media (max-width:540px) {
+    #hero {
+        padding: 130px 20px 0 20px;
+    }
+
+    .loans figure,
+    .contact figure {
+        width: 300px;
+        height: 200px;
+    }
+
+    .loans article h2 {
+        font-size: 1.5rem;
+    }
+
+    .brandRow {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .news h2,
+    .news p,
+    .news a {
+        text-align: center;
+        justify-content: center;
+    }
+}

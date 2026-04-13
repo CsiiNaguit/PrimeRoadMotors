@@ -1,0 +1,175 @@
+/* MAIN BACKGROUND & OVERLAY */
+main {
+    position: relative;
+    background-image: url(/FrontEnd/LoansInsurancePage/Assets/assets/random\ image/6.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+}
+
+main::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.6);
+    z-index: 0;
+}
+
+main>* {
+    position: relative;
+    z-index: 1;
+}
+
+/* SECTION CARD */
+section {
+    width: 100%;
+    max-width: 750px;
+    padding: 40px;
+    background: rgba(26, 26, 26, 0.85);
+    backdrop-filter: blur(10px);
+    border-radius: 14px;
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.4);
+    animation: fadeIn 0.3s ease;
+    margin: 130px 0 30px 0;
+}
+
+section a {
+    display: inline-block;
+    margin-bottom: 30px;
+    color: #477669;
+    font-weight: 500;
+    text-decoration: none;
+    transition: color 0.3s ease;
+    text-align: end;
+    width: 100%;
+}
+
+/* HEADINGS */
+h1 {
+    text-align: center;
+    font-family: 'Playfair Display', serif;
+    font-size: 32px;
+    margin-bottom: 10px;
+    color: #ffffff;
+}
+
+.formTitle {
+    font-size: 18px;
+    text-align: center;
+    color: #cfcfcf;
+    margin-bottom: 30px;
+}
+
+/* FORM LAYOUT */
+.formSection {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    margin-bottom: 10px;
+}
+
+.formSection label {
+    font-size: 14px;
+    margin-bottom: 6px;
+    display: block;
+    color: #e5e5e5;
+    font-weight: 500;
+}
+
+/* INPUT FIELDS */
+.formSection input[type="text"],
+.formSection input[type="email"],
+.formSection input[type="tel"],
+.formSection input[type="file"] {
+    width: 100%;
+    padding: 14px 16px;
+    font-size: 15px;
+    border-radius: 8px;
+    border: 1px solid #444;
+    background-color: #2a2a2a;
+    color: #fff;
+    transition: all 0.25s ease;
+}
+
+.formSection input:focus {
+    outline: none;
+    border-color: #477669;
+    box-shadow: 0 0 0 3px rgba(71, 118, 105, 0.3);
+}
+
+.fileInfo {
+    font-size: 13px;
+    color: #aaa;
+    margin-top: 5px;
+}
+
+/* SUBMIT BUTTON */
+button[type="submit"] {
+    width: 100%;
+    padding: 15px;
+    font-size: 16px;
+    font-weight: 600;
+    background: linear-gradient(135deg, #477669, #345647);
+    color: #fff;
+    border: none;
+    border-radius: 50px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    margin-top: 10px;
+}
+
+button[type="submit"]:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+}
+
+/* SUCCESS NOTIFICATION */
+.notification {
+    background: #28a745;
+    padding: 15px;
+    text-align: center;
+    font-size: 16px;
+    border-radius: 8px;
+    margin-top: 20px;
+    display: none;
+    animation: fadeIn 0.3s ease;
+}
+
+/* ANIMATION */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+    section {
+        margin: 20px;
+        margin-top: 120px;
+        padding: 25px;
+    }
+
+    h1 {
+        font-size: 24px;
+    }
+}
+
+@media (max-width: 480px) {
+    section {
+        margin-top: 100px
+    }
+
+    h1 {
+        font-size: 20px;
+    }
+}

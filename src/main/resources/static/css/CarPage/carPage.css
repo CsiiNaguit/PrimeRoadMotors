@@ -1,0 +1,966 @@
+.carsPageMain {
+    max-width: 1200px;
+    margin: 140px auto;
+    padding: 0 20px;
+    display: grid;
+    grid-template-columns: 230px 1fr;
+    gap: 32px;
+    align-items: start;
+}
+
+aside {
+    border: 1px solid var(--border2);
+    border-radius: 12px;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+}
+
+
+.filterFooter{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-evenly;
+    gap: 10px;
+    margin: 14px 0px; 
+}
+
+aside h2 {
+    color: var(--dark);
+    font-size: 15px;
+    font-weight: 600
+}
+aside section {
+    padding: 16px 0;
+    border-bottom: 1px solid var(--border2)
+}
+
+aside section:last-child {
+    border-bottom: none
+}
+
+aside section button {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: 0 0;
+    border: none;
+    text-align: left;
+    font-size: 13px;
+    font-weight: 600;
+    color: var(--dark);
+    margin-bottom: 12px;
+    cursor: pointer;
+    padding: 0;
+    transition: color .2s
+}
+
+aside section button:hover {
+    color: var(--primary)
+}
+
+aside section button i {
+    font-size: 10px;
+    transition: transform .3s ease
+}
+
+aside section button i.rotated {
+    transform: rotate(-180deg)
+}
+
+.filterContent {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    max-height: 500px;
+    overflow: hidden;
+    transition: max-height .3s ease, opacity .3s ease
+}
+
+.filterContent.collapsed {
+    max-height: 0;
+    opacity: 0
+}
+
+.filterGrid {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 8px
+}
+
+.filterContent.filterGrid label {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    cursor: pointer;
+    font-size: 12px;
+    color: var(--dark)
+} 
+
+
+.filterContent.filterGrid label input[type=checkbox] {
+    appearance: none;
+    -webkit-appearance: none;
+    width: 14px;
+    height: 14px;
+    border: 1px solid #333;
+    background-color: var(--surface);
+    border-radius: 3px;
+    cursor: pointer;
+    position: relative;  
+}
+ 
+.filterContent.filterGrid label input[type=checkbox]:checked {
+    background-color: var(--primary);
+    border-color: var(--primary);
+}
+ 
+.filterContent.filterGrid label input[type=checkbox]:checked::after {
+    content: "";
+    position: absolute;
+    left: 3px;
+    top: 1px;
+    width: 4px;
+    height: 8px;
+    border: solid white;
+    border-width: 0 2px 2px 0;
+    transform: rotate(45deg);
+}
+
+.yearInputs {
+    flex-direction: row;
+    display: flex;
+    align-items: center;
+    gap: 8px
+}
+
+.filterContent.yearInputs div {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 4px
+}
+
+.filterContent.yearInputs div label {
+    font-size: 11px;
+    font-weight: 500;
+    color: var(--muted)
+}
+
+.filterContent.yearInputs div input {
+    padding: 8px 0px;
+    border: 1px solid var(--border);
+    border-radius: 6px;
+    font-size: 12px;
+    background-color: var(--surface);
+    text-indent: 4px;
+    font-family: var(--sans);
+    color: var(--dark)
+}
+
+.filterContent.yearInputs div input:focus {
+    outline: 0;
+    border-color: var(--primary)
+}
+
+.yearSeparator {
+    font-size: 11px;
+    color: var(--muted);
+    padding-top: 20px
+}
+
+.priceRangeDisplay {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 12px;
+    padding: 10px 12px;
+    /* background: #f5f5f5; */
+    background-color: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 8px
+}
+
+.priceLabel {
+    font-size: 13px;
+    font-weight: 600;
+    color: var(--dark)
+}
+
+.priceSeparator {
+    font-size: 12px;
+    color: var(--muted)
+}
+
+.priceSliders {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    padding: 10px 0;
+}
+
+.priceSlider {
+    -webkit-appearance: none;
+    appearance: none;
+    width: 100%;
+    height: 4px;
+    background: linear-gradient(to right, var(--primary) 0%, var(--primary) 50%, var(--border2) 50%, var(--border2) 100%);
+    border-radius: 2px;
+    outline: 0;
+    cursor: pointer;
+}
+
+.priceSlider::-webkit-slider-thumb {
+    -webkit-appearance: none;
+    appearance: none;
+    width: 16px;
+    height: 16px;
+    background: var(--primary);
+    border: 2px solid var(--bg);
+    border-radius: 50%;
+    cursor: pointer;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, .2);
+    transition: background .2s
+}
+
+.priceSlider::-webkit-slider-thumb:hover {
+    background: var(--primary-lt)
+}
+
+.priceSlider::-moz-range-thumb {
+    width: 16px;
+    height: 16px;
+    background: var(--primary);
+    border: 2px solid var(--bg);
+    border-radius: 50%;
+    cursor: pointer;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, .2);
+    transition: background .2s
+}
+
+.priceSlider::-webkit-slider-thumb:hover,
+.priceSlider::-moz-range-thumb:hover {
+    background: var(--primary-lt)
+}
+
+.mobileFilterToggle {
+    display: none;
+    align-items: center;
+    gap: 8px;
+    padding: 12px 20px;
+    background-color: var(--surface);
+    color: var(--cream);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: 500;
+    cursor: pointer;
+    margin-bottom: 20px;
+}
+
+.mobileSortSelect {
+    appearance: none;
+    -webkit-appearance: none;
+    -moz-appearance: none;
+    width: 100%
+}
+
+.mobileFilterBar {
+    display: flex;
+    flex-direction: row;
+    gap: 10px
+}
+
+.mobileSortSelect {
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='14' height='14' fill='gray' viewBox='0 0 16 16'%3E%3Cpath d='M1.5 5l6 6 6-6' stroke='gray' stroke-width='2' fill='none' stroke-linecap='round'/%3E%3C/svg%3E");
+    background-repeat: no-repeat;
+    background-position: right 15px center;
+    background-size: 14px;
+    padding-right: 40px;
+}
+
+.mobileFilterOverlay {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(0, 0, 0, .5);
+    backdrop-filter: blur(4px);
+    z-index: 499;
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity .3s ease, visibility .3s ease
+}
+
+.mobileFilterOverlay.active {
+    opacity: 1;
+    visibility: visible
+}
+
+.carsContent {
+    min-height: 100vh
+}
+
+.carsGrid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    margin-bottom: 40px
+}
+
+.carCard {
+    position: relative;
+    background: var(--bg);
+    border: 1px solid var(--border2);
+    border-radius: 12px;
+    overflow: hidden;
+    transition: transform .2s, box-shadow .2s
+}
+
+.carCard:hover { 
+    border-color: var(--primary);
+    cursor: pointer;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.1);
+    transform: translateY(-4px);
+}
+
+.addToGarage i {
+    font-size: 14px;
+    color: var(--primary)
+}
+
+.addToGarage:hover,
+.addToGarage.active {
+    background: var(--primary);
+    color: white;
+    border-color: var(--primary); 
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.1);
+    transform: translateY(-4px);
+}
+
+.addToGarage:hover svg,
+.addToGarage.active i,
+.addToGarage.active svg {
+    color: white
+}
+
+.addToGarage.active svg {
+    fill: white
+}
+
+.carCardImage {
+    width: 100%;
+    height: 180px;
+    /* background: #f5f5f5; */
+    background-color: var(--surface);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden
+}
+
+.carCardImage img {
+    width: 100%;
+    height: 100%;
+    object-fit: scale-down
+}
+
+.carCardContent {
+    padding: 16px
+}
+
+.carCardHeader {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 12px
+}
+
+.carCardName,
+.carCardPrice {
+    font-size: 14px;
+    font-weight: 600;
+    color: var(--dark)
+}
+
+.carCardName {
+    font-size: 15px
+}
+
+.carCardSpecs {
+    display: flex;
+    justify-content: space-around;
+    flex-direction: row;
+    gap: 6px;
+    margin-bottom: 14px
+}
+
+.specBadge {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    font-size: 10px;
+    color: var(--dark);
+    text-align: center;
+    gap: 4px
+}
+
+.specBadge i {
+    font-size: 14px;
+    /* background: #f5f5f5; */
+    background-color: var(--surface);
+    border: 1px solid var(--border);
+    padding: 8px;
+    border-radius: 8px;
+    color: var(--muted)
+}
+
+.carCardActions {
+    display: flex;
+    align-items: center;
+    gap: 10px
+}
+
+.btnApplyFilters {
+    padding: 10px 12px;
+    background: var(--primary);
+    color: var(--cream);
+    border: none;
+    border-radius: 6px;
+    font-size: 10px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background .2s
+}
+ 
+
+
+
+.resetFilters {
+    padding: 10px 12px;
+    background: tomato;
+    color: var(--cream);
+    border: 1px solid tomato;
+    border-radius: 6px;
+    font-size: 10px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background .2s
+}
+
+.resetFilters:hover {
+    color: var(--cream);
+    background-color: rgb(236, 102, 78); 
+    transform: translateY(-2px);
+}
+
+.resetFilters i {
+    font-size: 10px
+}
+
+
+.btnViewDetails {
+    font-size: 12px;
+    color: var(--dark);
+    font-weight: 500;
+    transition: color .2s
+}
+
+.btnViewDetails:hover {
+    color: var(--primary)
+}
+
+.pagination {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    padding: 20px 0
+}
+
+.paginationLink {
+    padding: 10px 16px;
+    border: 1px solid var(--border2);
+    border-radius: 6px;
+    font-size: 13px;
+    color: var(--dark);
+    transition: all .2s;
+    min-width: 40px;
+    text-align: center
+}
+
+.paginationLink:hover { 
+    color: var(--primary);
+    border-color: var(--primary);
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.1);
+    transform: translateY(-4px);
+}
+
+.paginationLink.active {
+    background: var(--primary);
+    color: var(--bg)
+}
+
+.listingsTitle {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 2rem;
+    padding-bottom: 1.5rem;
+    border-bottom: 2px solid var(--border2);
+    gap: 1rem;
+    animation: fadeInUp 0.3s ease
+}
+
+.listingsTitleLeft {
+    flex: 1
+}
+
+.listingsTitleLeft a {
+    display: none;
+    color: var(--cream);
+    position: absolute;
+    margin-bottom: 10px;
+
+}
+
+.listingsTitleLeft i {
+   
+    font-size: 30px; 
+}
+
+.listingsMainTitle {
+    font-size: 24px;
+    font-weight: 700;
+    color: var(--dark);
+    margin: 0 0 6px 0;
+    line-height: 1.2
+}
+
+.listingsSubtitle {
+    font-size: 13px;
+    color: var(--muted);
+    margin: 0;
+    font-weight: 400
+}
+
+.btnViewGarage,
+.btnBackToAll {
+    padding: 10px 18px;
+    border-radius: 8px;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.2s ease
+}
+
+.btnViewGarage {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    background: var(--primary);
+    color: white;
+    border: none;
+    white-space: nowrap;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1)
+}
+
+.btnViewGarage:hover,
+.btnBackToAll:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15)
+}
+
+.btnViewGarage:hover ,.btnApplyFilters:hover  {
+    background-color: var(--primary-lt);
+    border: 1px solid var(--primary);
+    /* color: var(--primary); */
+    transform: translateY(-2px);
+}
+
+.garageCount {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 20px;
+    height: 20px;
+    padding: 0 6px;
+    background: rgba(255, 255, 255, 0.3); 
+    border-radius: 10px;
+    font-size: 11px;
+    font-weight: 700
+}
+
+.addToGarage {
+    position: absolute;
+    top: 12px;
+    right: 12px;
+    /* background: white; */
+    background-color: var(--surface);
+    border: 1px solid var(--border2);
+    border-radius: 8px;
+    padding: 8px 12px;
+    font-size: 12px;
+    font-weight: 600;
+    color: var(--dark);
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    cursor: pointer;
+    /* opacity: 0; */
+    transform: translateY(-5px);
+    transition: all 0.2s ease;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    z-index: 10
+}
+
+.carCard:hover .addToGarage,
+.addToGarage.in-garage {
+    opacity: 1;
+    transform: translateY(0)
+}
+
+.carCard:hover a{
+    color: var(--primary);
+}
+
+.addToGarage svg {
+    width: 18px;
+    height: 18px
+}
+
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(10px)
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0)
+    }
+}
+
+.carRating {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    margin-bottom: 10px
+}
+
+.carRating i {
+    font-size: 11px;
+    color: var(--primary)
+}
+
+.carRating i.fa-regular.fa-star {
+    color: #d1d5db
+}
+
+.ratingValue {
+    font-size: 11px;
+    font-weight: 600;
+    color: var(--muted);
+    margin-left: 2px
+}
+
+.carDescription {
+    font-size: 11px;
+    line-height: 1.5;
+    color: var(--muted);
+    margin-bottom: 12px;
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden
+}
+
+.carBadge {
+    position: absolute;
+    top: 12px;
+    left: 12px;
+    background: var(--primary);
+    color: white;
+    padding: 4px 10px;
+    border-radius: 6px;
+    font-size: 10px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    z-index: 5
+}
+
+.garageModeIndicator {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 6px 12px;
+    background: linear-gradient(135deg, var(--primary) 0%, var(--primary-lt, #2a2a30) 100%);
+    color: white;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 600;
+    margin-bottom: 12px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    animation: slideInBounce 0.5s cubic-bezier(0.68, -0.55, 0.265, 1.55)
+}
+
+.garageModeIndicator svg {
+    flex-shrink: 0
+}
+
+.garageModeIndicator span {
+    text-transform: uppercase;
+    letter-spacing: 0.5px
+}
+
+.btnBackToAll {
+    
+    background: var(--primary);
+  
+    color: white; 
+    border: none;
+}
+
+.btnBackToAll:hover {
+    background: var(--primary-lt);
+    
+    color: var(--cream);
+    border: 2px solid var(--primary)
+}
+ 
+
+@keyframes slideInBounce {
+    0% {
+        opacity: 0;
+        transform: translateX(-20px) scale(0.8)
+    }
+
+    60% {
+        transform: translateX(5px) scale(1.05)
+    }
+
+    100% {
+        opacity: 1;
+        transform: translateX(0) scale(1)
+    }
+}
+
+@media (max-width:900px) {
+    .carsPageMain {
+        grid-template-columns: 1fr;
+        gap: 20px
+    }
+
+    aside {
+        position: static
+    }
+
+    .carsGrid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 16px
+    }
+
+    .footerBrand {
+        flex: 100%
+    }
+}
+
+@media (max-width: 768px) {
+    .listingsTitle {
+        flex-direction: column;
+        align-items: flex-start;
+        margin-bottom: 1.5rem;
+        padding-bottom: 1rem;
+        gap: 1rem
+    }
+
+    .listingsMainTitle {
+        font-size: 20px
+    }
+
+    .listingsSubtitle {
+        font-size: 12px
+    }
+
+    .btnViewGarage,
+    .btnBackToAll {
+        width: 100%;
+        justify-content: center;
+        padding: 12px 18px
+    }
+
+    .garageModeIndicator {
+        font-size: 11px;
+        padding: 5px 10px;
+        gap: 6px;
+        margin-bottom: 10px
+    }
+
+    .garageModeIndicator svg {
+        width: 16px;
+        height: 16px
+    }
+
+    .listingsTitle:has(.garageModeIndicator) .listingsMainTitle {
+        font-size: 22px
+    }
+}
+
+@media (max-width: 480px) {
+
+ 
+    .listingsTitle { 
+        align-items: end; 
+    }
+    
+    .listingsTitleLeft a {
+        position: absolute; 
+        left: 14px;
+        display: flex;
+    
+    }
+
+    .listingsTitle {
+        margin-bottom: 1rem
+    }
+
+    .listingsMainTitle {
+        font-size: 18px
+    }
+
+    .listingsSubtitle {
+        font-size: 11px
+    }
+
+    .btnViewGarage {
+        font-size: 12px;
+        padding: 10px 16px
+    }
+
+    .addToGarage.in-garage {
+        opacity: 1;
+        transform: translateY(0)
+    }
+
+    .garageModeIndicator {
+        font-size: 10px;
+        padding: 4px 8px
+    }
+
+    .btnBackToAll {
+        font-size: 12px;
+        padding: 10px 16px
+    }
+
+    .listingsTitle:has(.garageModeIndicator) .listingsMainTitle {
+        font-size: 20px
+    }
+
+    .carsPageMain {
+        margin: 20px auto;
+        margin-top: 100px;
+        padding: 0 16px
+    }
+
+    .mobileFilterToggle {
+        display: flex;
+        width: 100%
+    }
+
+    aside {
+        position: fixed;
+        top: 0;
+        left: -100%;
+        height: 100vh;
+        width: 280px;
+        max-width: 85vw;
+        background-color: var(--bg);
+        z-index: 500;
+        transition: left .3s ease;
+        overflow-y: auto;
+        border-radius: 0;
+        border-right: 1px solid var(--border2)
+    }
+
+    aside.active {
+        left: 0
+    }
+
+    .mobileFilterOverlay {
+        display: block
+    }
+
+    .carsGrid {
+        grid-template-columns: 1fr
+    }
+
+    .carCardSpecs {
+        grid-template-columns: repeat(5, 1fr)
+    }
+
+    .specBadge {
+        font-size: 9px;
+        padding: 6px 4px
+    }
+
+    .specBadge i {
+        font-size: 12px
+    }
+
+    .pagination {
+        flex-wrap: wrap;
+        gap: 6px
+    }
+
+    .paginationLink {
+        padding: 8px 12px;
+        font-size: 12px
+    }
+}
+
+@keyframes fadeUp {
+    from {
+        opacity: 0;
+        transform: translateY(18px)
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0)
+    }
+}
+
+.carCard {
+    animation: fadeUp .4s ease both
+}
+
+.carCard:nth-child(1) {
+    animation-delay: 50ms
+}
+
+.carCard:nth-child(2) {
+    animation-delay: .1s
+}
+
+.carCard:nth-child(3) {
+    animation-delay: .15s
+}
+
+.carCard:nth-child(4) {
+    animation-delay: .2s
+}
+
+.carCard:nth-child(5) {
+    animation-delay: .25s
+}
+
+.carCard:nth-child(6) {
+    animation-delay: .3s
+}

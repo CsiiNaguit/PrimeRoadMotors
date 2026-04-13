@@ -1,0 +1,399 @@
+.articleWrapper {
+    padding: 160px 100px 80px;
+    background-color: #0a0a0a;
+}
+
+.articleContainer {
+    display: flex;
+    gap: 40px;
+    max-width: 1400px;
+    margin: 0 auto;
+}
+
+.articleContent {
+    flex: 3;
+    background-color: #111111;
+    padding: 50px;
+    border-radius: 10px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.3);
+    border: 1px solid #333;
+}
+
+.articleHeader {
+    margin-bottom: 30px;
+}
+
+.articleDate {
+    color: #888;
+    font-size: 0.9rem;
+    margin-bottom: 15px;
+}
+
+.articleTitle {
+    font-size: 2.5rem;
+    color: #ffffff;
+    line-height: 1.3;
+    margin-bottom: 20px;
+}
+
+.articleFeaturedImage {
+    width: 100%;
+    height: 400px;
+    border-radius: 8px;
+    overflow: hidden;
+    margin-bottom: 40px;
+    border: 1px solid #333;
+}
+
+.articleFeaturedImage img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.articleBody {
+    color: #cccccc;
+    line-height: 1.8;
+    font-size: 1.05rem;
+}
+
+.articleBody p {
+    margin-bottom: 20px;
+    text-align: justify;
+}
+
+.articleBody h2 {
+    color: #ffffff;
+    font-size: 1.8rem;
+    margin: 40px 0 20px;
+    padding-bottom: 10px;
+    border-bottom: 2px solid #5a965a;
+}
+
+.articleBody h3 {
+    color: #ffffff;
+    font-size: 1.4rem;
+    margin: 30px 0 15px;
+}
+
+.articleBody ul {
+    margin: 20px 0;
+    padding-left: 40px;
+}
+
+.articleBody ul li {
+    margin-bottom: 12px;
+    line-height: 1.6;
+}
+
+.articleBody ul li strong {
+    color: #5a965a;
+}
+
+.articleFooter {
+    margin-top: 50px;
+    padding-top: 30px;
+    border-top: 2px solid #333;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.shareSection h3 {
+    font-size: 1.1rem;
+    margin-bottom: 15px;
+    color: #ffffff;
+}
+
+.socialButtons {
+    display: flex;
+    gap: 15px;
+}
+
+.socialBtn {
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    text-decoration: none;
+    transition: transform 0.3s ease;
+}
+
+.socialBtn:hover {
+    transform: translateY(-3px);
+}
+
+.socialBtn.facebook {
+    background-color: #1877f2;
+}
+
+.socialBtn.twitter {
+    background-color: #1da1f2;
+}
+
+.socialBtn.linkedin {
+    background-color: #0077b5;
+}
+
+.socialBtn.whatsapp {
+    background-color: #25d366;
+}
+
+.backToNews {
+    color: #5a965a;
+    text-decoration: none;
+    font-weight: 700;
+    font-size: 1.1rem;
+    transition: color 0.3s ease;
+}
+
+.backToNews:hover {
+    color: #4a8a4a;
+}
+
+.articleSidebar {
+    flex: 1;
+    height: fit-content;
+    position: sticky;
+    top: 140px;
+}
+
+.sidebarWidget {
+    background-color: #111111;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.3);
+    border: 1px solid #333;
+}
+
+.widgetTitle {
+    font-size: 1.3rem;
+    color: #ffffff;
+    margin-bottom: 25px;
+    padding-bottom: 15px;
+    border-bottom: 2px solid #5a965a;
+}
+
+.sidebarArticle {
+    margin-bottom: 30px;
+    padding-bottom: 25px;
+    border-bottom: 1px solid #333;
+}
+
+.sidebarArticle:last-child {
+    border-bottom: none;
+    margin-bottom: 0;
+    padding-bottom: 0;
+}
+
+.sidebarArticleThumb {
+    width: 100%;
+    height: 150px;
+    border-radius: 8px;
+    overflow: hidden;
+    margin-bottom: 15px;
+    border: 1px solid #333;
+}
+
+.sidebarArticleThumb img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.3s ease;
+}
+
+.sidebarArticle:hover .sidebarArticleThumb img {
+    transform: scale(1.05);
+}
+
+.sidebarArticle h4 {
+    font-size: 1rem;
+    color: #ffffff;
+    margin-bottom: 8px;
+    line-height: 1.4;
+}
+
+.sidebarArticle p {
+    color: #aaa;
+    font-size: 0.9rem;
+    margin-bottom: 10px;
+    line-height: 1.5;
+}
+
+.sidebarReadMore {
+    color: #5a965a;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 0.9rem;
+    transition: color 0.3s ease;
+}
+
+.sidebarReadMore:hover {
+    color: #4a8a4a;
+}
+
+/* RESPONSIVE */
+@media (max-width: 1200px) {
+    .articleWrapper {
+        padding: 140px 50px 60px;
+    }
+
+    .articleContent {
+        padding: 35px;
+    }
+
+    .articleTitle {
+        font-size: 2rem;
+    }
+}
+
+@media (max-width: 768px) {
+    .articleWrapper {
+        padding: 180px 20px 40px;
+        background-color: #0a0a0a;
+    }
+
+    .articleContainer {
+        flex-direction: column;
+    }
+
+    .articleContent {
+        padding: 25px 20px;
+    }
+
+    .articleTitle {
+        font-size: 1.6rem;
+        line-height: 1.4;
+    }
+
+    .articleFeaturedImage {
+        height: 250px;
+        margin-bottom: 30px;
+    }
+
+    .articleBody {
+        font-size: 1rem;
+        line-height: 1.7;
+    }
+
+    .articleBody p {
+        margin-bottom: 18px;
+    }
+
+    .articleBody h2 {
+        font-size: 1.5rem;
+        margin: 30px 0 15px;
+    }
+
+    .articleBody h3 {
+        font-size: 1.2rem;
+        margin: 25px 0 12px;
+    }
+
+    .articleBody ul {
+        padding-left: 25px;
+    }
+
+    .articleFooter {
+        flex-direction: column;
+        gap: 25px;
+        align-items: flex-start;
+        margin-top: 40px;
+        padding-top: 25px;
+    }
+
+    .backToNews {
+        font-size: 1rem;
+    }
+
+    .articleSidebar {
+        position: static;
+        margin-top: 30px;
+    }
+
+    .sidebarWidget {
+        padding: 25px 20px;
+    }
+
+    .widgetTitle {
+        font-size: 1.2rem;
+        margin-bottom: 20px;
+    }
+
+    .sidebarArticle {
+        margin-bottom: 25px;
+        padding-bottom: 20px;
+    }
+
+    .sidebarArticleThumb {
+        height: 180px;
+        margin-bottom: 12px;
+    }
+
+    .sidebarArticle h4 {
+        font-size: 0.95rem;
+        margin-bottom: 6px;
+    }
+
+    .sidebarArticle p {
+        font-size: 0.85rem;
+        margin-bottom: 8px;
+    }
+
+    .socialButtons {
+        gap: 12px;
+    }
+
+    .socialBtn {
+        width: 40px;
+        height: 40px;
+        font-size: 0.9rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .articleWrapper {
+        padding: 160px 15px 30px;
+    }
+
+    .articleContent {
+        padding: 20px 15px;
+        border-radius: 8px;
+    }
+
+    .articleTitle {
+        font-size: 1.4rem;
+    }
+
+    .articleDate {
+        font-size: 0.85rem;
+    }
+
+    .articleFeaturedImage {
+        height: 200px;
+        border-radius: 6px;
+    }
+
+    .articleBody {
+        font-size: 0.95rem;
+    }
+
+    .articleBody h2 {
+        font-size: 1.3rem;
+    }
+
+    .articleBody h3 {
+        font-size: 1.1rem;
+    }
+
+    .sidebarWidget {
+        padding: 20px 15px;
+    }
+
+    .sidebarArticleThumb {
+        height: 150px;
+    }
+}

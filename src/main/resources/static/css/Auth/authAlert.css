@@ -1,0 +1,176 @@
+/* ============================= */
+/* BACKDROPS */
+/* ============================= */
+.authAlertBackdrop,
+.authSuccessBackdrop {
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.6);
+    backdrop-filter: blur(6px);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 2000;
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity 0.3s ease, visibility 0.3s ease;
+    padding: 20px;
+}
+
+.authAlertBackdrop.active,
+.authSuccessBackdrop.active {
+    opacity: 1;
+    visibility: visible;
+}
+
+/* ============================= */
+/* MODAL SECTIONS */
+/* ============================= */
+.authAlertBackdrop section,
+.authSuccessBackdrop section {
+    position: relative;
+    background: #1f1f1f;
+    border-radius: 12px;
+    padding: 30px 25px;
+    max-width: 400px;
+    width: 100%;
+    text-align: center;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.4);
+    animation: modalIn 0.3s ease forwards;
+}
+
+@keyframes modalIn {
+    from { transform: translateY(-20px); opacity: 0; }
+    to { transform: translateY(0); opacity: 1; }
+}
+
+/* ============================= */
+/* ICONS */
+/* ============================= */
+.authAlertBackdrop section figure,
+.authSuccessBackdrop section figure {
+    font-size: 3rem;
+    margin-bottom: 15px;
+}
+
+.authAlertBackdrop section figure i {
+    color: #f39c12; /* warning color for alert */
+}
+
+.authSuccessBackdrop section figure i {
+    color: #2ecc71; /* green for success */
+}
+
+/* ============================= */
+/* HEADINGS & PARAGRAPHS */
+/* ============================= */
+.authAlertBackdrop h3,
+.authSuccessBackdrop h3 {
+    font-size: 1.25rem;
+    color: #fff;
+    margin-bottom: 10px;
+}
+
+.authAlertBackdrop p,
+.authSuccessBackdrop p {
+    font-size: 0.95rem;
+    color: #ccc;
+    margin-bottom: 20px;
+}
+
+/* ============================= */
+/* BUTTONS */
+/* ============================= */
+.authAlertActions {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-bottom: 15px;
+}
+
+.authAlertActions button,
+.authSuccessClose {
+    padding: 10px 20px;
+    border-radius: 50px;
+    border: none;
+    font-size: 0.9rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.btnAlertLogin {
+    background-color: #3498db;
+    color: #fff;
+}
+
+.btnAlertLogin:hover {
+    background-color: #2980b9;
+    transform: translateY(-2px);
+}
+
+.btnAlertSignup {
+    background-color: #2ecc71;
+    color: #fff;
+}
+
+.btnAlertSignup:hover {
+    background-color: #27ae60;
+    transform: translateY(-2px);
+}
+
+.authSuccessClose {
+    background-color: #2ecc71;
+    color: #fff;
+    width: 50%;
+    margin: 0 auto;
+}
+
+.authSuccessClose:hover {
+    background-color: #27ae60;
+    transform: translateY(-2px);
+}
+
+/* ============================= */
+/* CLOSE BUTTON (X) */
+/* ============================= */
+.authAlertClose {
+    position: absolute;
+    top: 12px;
+    right: 12px;
+    background: transparent;
+    border: none;
+    color: #fff;
+    font-size: 1.4rem;
+    cursor: pointer;
+    transition: color 0.3s ease, transform 0.2s ease;
+}
+
+.authAlertClose:hover {
+    color: #f39c12;
+    transform: scale(1.1);
+}
+
+/* ============================= */
+/* RESPONSIVE DESIGN */
+/* ============================= */
+@media (max-width: 480px) {
+    .authAlertBackdrop section,
+    .authSuccessBackdrop section {
+        padding: 20px;
+    }
+
+    .authAlertBackdrop section figure,
+    .authSuccessBackdrop section figure {
+        font-size: 2.5rem;
+    }
+
+    .authAlertActions {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .authSuccessClose {
+        width: 100%;
+    }
+}

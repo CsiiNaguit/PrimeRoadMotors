@@ -1,0 +1,325 @@
+/* ============================= */
+/* MODAL BACKDROP */
+/* ============================= */
+.modalBackdrop {
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.65);
+    backdrop-filter: blur(8px);
+    z-index: 1000;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    opacity: 0;
+    visibility: hidden;
+
+    padding: 20px;
+    transition: opacity 0.3s ease, visibility 0.3s ease;
+}
+
+.modalBackdrop.active {
+    opacity: 1;
+    visibility: visible;
+}
+
+/* ============================= */
+/* MODAL CONTAINER (LOGIN & SIGNUP) */
+/* ============================= */
+.modalBackdrop #loginPage,
+.modalBackdrop #signupPage {
+    width: 100%;
+    max-width: 480px;
+    background-color: #171717;
+    border-radius: 14px;
+    padding: 30px 25px;
+    position: relative;
+    text-align: center;
+
+    max-height: 95vh;
+    overflow-y: auto;
+
+    transform: translateY(20px);
+    transition: transform 0.3s ease;
+}
+
+.modalBackdrop.active #loginPage,
+.modalBackdrop.active #signupPage {
+    transform: translateY(0);
+}
+
+/* ============================= */
+/* CLOSE BUTTON */
+/* ============================= */
+.modalBackdrop .closeModal {
+    position: absolute;
+    top: 15px;
+    right: 15px;
+    background: transparent;
+    border: none;
+    font-size: 1.6rem;
+    color: #ffffff;
+    cursor: pointer;
+    transition: color 0.3s ease, transform 0.2s ease;
+    z-index: 10;
+}
+
+.modalBackdrop .closeModal:hover {
+    color: #6bb39e;
+    transform: scale(1.1);
+}
+
+/* ============================= */
+/* HEADINGS */
+/* ============================= */
+.modalBackdrop h1,
+.modalBackdrop h2 {
+    margin-bottom: 20px;
+    font-weight: 600;
+    color: white;
+}
+
+.modalBackdrop h2 {
+    font-size: 1.4rem;
+}
+
+.modalBackdrop h1 {
+    font-size: 1.5rem;
+    text-align: center;
+}
+
+#signupPage .start {
+    color: #ffffff;
+}
+
+/* ============================= */
+/* FORMS */
+/* ============================= */
+.modalBackdrop form {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    text-align: left;
+}
+
+.modalBackdrop form .options{
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 15px;
+}
+
+.modalBackdrop label {
+    font-size: 0.9rem;
+    color: #ccc;
+}
+
+.modalBackdrop input[type="email"],
+.modalBackdrop input[type="password"],
+.modalBackdrop input[type="text"] {
+    color: white;
+    padding: 12px 12px 12px 40px;
+    margin-bottom: 5px;
+    background-color: #171717;
+    border-radius: 50px;
+    border: 1px solid #2a2a2a;
+    width: 100%;
+    font-size: 0.9rem;
+    background-position: 12px center;
+    background-repeat: no-repeat;
+    transition: border 0.3s ease, box-shadow 0.3s ease;
+}
+
+.modalBackdrop input::placeholder {
+    color: #999;
+}
+
+.modalBackdrop input:focus {
+    outline: none;
+    border: 1px solid #6bb39e;
+    box-shadow: 0 0 0 2px rgba(107, 179, 158, 0.2);
+}
+
+/* ============================= */
+/* NAME FIELDS (SIGNUP) */
+/* ============================= */
+.modalBackdrop .nameFields {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.modalBackdrop .nameFields .fieldGroup {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+/* ============================= */
+/* BUTTONS */
+/* ============================= */
+.modalBackdrop #login,
+.modalBackdrop #createAccount,
+.modalBackdrop #facebookLogin,
+.modalBackdrop #googleLogin,
+.modalBackdrop #googleSignup,
+.modalBackdrop #facebookSignup {
+    width: 100%;
+    padding: 12px;
+    font-size: 0.9rem;
+    font-weight: 600;
+    border-radius: 50px;
+    color: white;
+    border: none;
+    cursor: pointer;
+    margin-top: 10px;
+    transition: background 0.3s ease, transform 0.2s ease;
+}
+.modalBackdrop #login,
+.modalBackdrop #createAccount{
+    background-color: #198754;
+}
+
+.modalBackdrop #facebookLogin,
+.modalBackdrop #facebookSignup{
+    background-color: #0D6EFD;
+}
+.modalBackdrop #googleLogin,
+.modalBackdrop #googleSignup{
+    background-color: #DC3545;
+}
+
+.modalBackdrop #login:hover,
+.modalBackdrop #createAccount:hover,
+.modalBackdrop #googleLogin:hover,
+.modalBackdrop #googleSignup:hover,
+.modalBackdrop #facebookLogin:hover,
+.modalBackdrop #facebookSignup:hover {
+    transform: translateY(-2px);
+}
+
+.social-btn i {
+    font-size: 16px;
+}
+
+.social-btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    width: 100%;
+    padding: 10px;
+    border: none;
+    border-radius: 6px;
+    font-size: 14px;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+/* ============================= */
+/* LINKS & TERMS */
+/* ============================= */
+.modalBackdrop a {
+    color: #6bb39e;
+    font-size: 0.85rem;
+    text-decoration: none;
+}
+
+.modalBackdrop a:hover {
+    text-decoration: underline;
+}
+
+.modalBackdrop .terms {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    margin-bottom: 10px;
+}
+
+/* ============================= */
+/* DIVIDERS & API BUTTONS */
+/* ============================= */
+.divider {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.divider div {
+    flex: 1;
+    height: 1px;
+    background-color: #ccc;
+}
+
+.loginAPI {
+    display: flex;
+    flex-direction: column;
+}
+
+.loginAPI p{
+    margin-top: 20px;
+    text-align: center;
+    color: #ccc;
+}
+
+.divider p{
+    color: #ccc;
+}
+
+/* ============================= */
+/* ERROR MESSAGES */
+/* ============================= */
+.modalBackdrop .error-message {
+    color: #ff6b6b;
+    font-size: 0.75rem;
+    text-align: left;
+    padding-left: 10px;
+}
+
+.password-wrapper {
+    position: relative;
+    width: 100%;
+}
+
+.password-wrapper input {
+    width: 100%;
+    padding: 10px 40px 10px 10px; /* space for icon */
+    box-sizing: border-box;
+}
+
+.password-wrapper i {
+    position: absolute;
+    right: 12px;
+    top: 50%;
+    transform: translateY(-50%);
+    cursor: pointer;
+    color: #777;
+}
+
+.password-wrapper i:hover {
+    color: #333;
+}
+
+
+/* ============================= */
+/* RESPONSIVE BREAKPOINTS */
+/* ============================= */
+@media (min-width: 768px) {
+    .modalBackdrop #loginPage,
+    .modalBackdrop #signupPage {
+        max-width: 520px;
+        padding: 40px;
+    }
+
+    .modalBackdrop .nameFields {
+        flex-direction: row;
+    }
+}
+
+@media (min-width: 1200px) {
+    .modalBackdrop #loginPage,
+    .modalBackdrop #signupPage {
+        max-width: 580px;
+    }
+}

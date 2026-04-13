@@ -1,0 +1,55 @@
+h4{
+    font-size: 1.2rem;
+    font-family: "Lusitana", serif;
+}
+a{
+    color: #fefbf6;
+}
+ul li{
+    text-decoration: none;
+    list-style: none;
+}
+footer {
+    background-color: #091315;
+    color: #fefbf6;
+    padding: 50px 120px;
+}
+.footerMain{
+    display: flex;
+    justify-content: space-between;
+}
+.footerBrands {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+.footerBrands ul {
+    display: flex;
+    gap: 20px;
+}
+.footerBrands ul li a{
+    font-size: 30px;
+}
+.footerBrands a img{
+    width: 50%;
+    height: auto;
+}
+.footerLinks {
+    display: flex;
+    gap: 50px;
+}
+
+.footerLinks div {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+.footerLinks div ul{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+.footerCopyright {
+    text-align: center;
+    margin-top: 30px;
+}

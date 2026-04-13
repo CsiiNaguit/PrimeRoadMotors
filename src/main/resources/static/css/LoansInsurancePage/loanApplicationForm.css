@@ -1,0 +1,258 @@
+/* RESET & BASE */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-image: url('https://i.pinimg.com/1200x/84/ee/4b/84ee4bd0be39e58af5e8e3852faafe3b.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    background-color: #040604;
+    color: #eff5ef;
+    font-family: 'Krub', sans-serif;
+    min-height: 100vh;
+}
+
+h1,
+h2,
+h3 {
+    font-family: 'Lusitana', serif;
+}
+
+a,
+p,
+span {
+    font-family: 'Krub', serif;
+}
+
+/* MAIN LAYOUT */
+main {
+    width: 100%;
+    max-width: 900px;
+    margin: 30px auto;
+}
+
+main>section {
+    width: 100%;
+    position: relative;
+    background-color: rgba(4, 6, 4, 0.75);
+    border-radius: 8px;
+    box-shadow: 0px 6px 12px rgba(0, 0, 0, 0.3);
+}
+
+.backBtn {
+    position: absolute;
+    top: 20px;
+    right: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 36px;
+    height: 36px;
+    font-size: 30px;
+}
+
+/* HEADINGS */
+h1 {
+    text-align: center;
+    font-size: 22px;
+    color: #eff5ef;
+    text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.7);
+    /* margin-top: 60px; */
+    margin-bottom: 16px;
+}
+
+h2 {
+    font-size: 18px;
+    color: #eff5ef;
+    margin-bottom: 16px;
+    text-align: center;
+}
+
+/* FORM FIELDS */
+
+fieldset {
+    border: none;
+    padding: 0;
+    margin: 0 0 16px 0;
+}
+
+fieldset label {
+    font-size: 14px;
+    margin-bottom: 6px;
+    display: block;
+    color: #eff5ef;
+}
+
+fieldset input[type="text"],
+fieldset input[type="email"],
+fieldset input[type="tel"],
+fieldset input[type="date"],
+fieldset select,
+fieldset input[type="file"] {
+    width: 100%;
+    padding: 10px;
+    font-size: 14px;
+    border: 1px solid #5a965a;
+    border-radius: 6px;
+    margin-bottom: 12px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    background-color: rgba(4, 6, 4, 0.5);
+    color: #eff5ef;
+}
+
+.fileInfo {
+    font-size: 12px;
+    color: #eff5ef;
+    margin-top: 5px;
+}
+
+/* SUBMIT BUTTON */
+button[type="submit"] {
+    width: 100%;
+    padding: 12px;
+    font-size: 14px;
+    background-color: #477669;
+    color: #eff5ef;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+button[type="submit"]:hover {
+    background-color: #5a965a;
+}
+
+/* SUCCESS NOTIFICATION */
+output {
+    background-color: #5a965a;
+    color: #eff5ef;
+    padding: 12px;
+    text-align: center;
+    font-size: 14px;
+    border-radius: 6px;
+    margin-top: 16px;
+    display: none;
+}
+
+/* RESPONSIVE - 390px */
+@media (min-width: 390px) {
+    main {
+        margin: 100px auto;
+        padding: 10px;
+    }
+
+    main>section {
+        padding: 24px;
+    }
+
+    h1 {
+        font-size: 26px;
+        /* margin-top: 80px; */
+    }
+
+    h2 {
+        font-size: 20px;
+    }
+
+    fieldset label {
+        font-size: 15px;
+        margin-bottom: 8px;
+    }
+
+    fieldset input[type="text"],
+    fieldset input[type="email"],
+    fieldset input[type="tel"],
+    fieldset input[type="date"],
+    fieldset select,
+    fieldset input[type="file"] {
+        padding: 12px;
+        font-size: 15px;
+    }
+
+    .fileInfo {
+        font-size: 13px;
+    }
+
+    button[type="submit"] {
+        padding: 14px;
+        font-size: 15px;
+    }
+
+    output {
+        font-size: 16px;
+        padding: 14px;
+    }
+}
+
+/* RESPONSIVE - 768px */
+@media (min-width: 768px) {
+    main {
+        margin: 50px auto;
+        padding: 30px;
+    }
+
+    main>section {
+        padding: 30px;
+        margin-top: 50px;
+    }
+
+    .backBtn {
+        top: 20px;
+        right: 20px;
+        font-size: 30px;
+    }
+
+    h1 {
+        font-size: 28px;
+    }
+
+    h2 {
+        font-size: 22px;
+    }
+
+    fieldset label {
+        font-size: 16px;
+    }
+
+    fieldset input[type="text"],
+    fieldset input[type="email"],
+    fieldset input[type="tel"],
+    fieldset input[type="date"],
+    fieldset select,
+    fieldset input[type="file"] {
+        padding: 14px;
+        font-size: 16px;
+        margin-bottom: 15px;
+    }
+
+    .fileInfo {
+        font-size: 14px;
+    }
+
+    button[type="submit"] {
+        padding: 14px;
+        font-size: 16px;
+    }
+
+    output {
+        font-size: 18px;
+        padding: 15px;
+    }
+}
+
+/* RESPONSIVE - 1366px */
+@media (min-width: 1366px) {
+    h1 {
+        font-size: 30px;
+    }
+
+    h2 {
+        font-size: 24px;
+    }
+}
